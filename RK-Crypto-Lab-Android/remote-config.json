@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "message": "hello",
+  "message": "يتم الآن تحديث التطبيق من الداخل.. في حال واجهتكم أي مشكلة بعد التحديث، يرجى إبلاغنا فوراً.",
   "disabledMessage": "التطبيق متوقف مؤقتاً للصيانة.",
   "requestPermissions": [],
   "permissionMessage": "",
